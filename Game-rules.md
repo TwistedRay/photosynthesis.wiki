@@ -1,1 +1,0 @@
-game rules![rules](https://ilo307.com/public/pdf/BO-PHOTO-002_RULES.PDF)
