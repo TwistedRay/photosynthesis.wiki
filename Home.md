@@ -1,1 +1,1 @@
-Welcome to the photosynthesis wiki!
+[https://ilo307.com/public/pdf/BO-PHOTO-002_RULES.PDF](rules)
